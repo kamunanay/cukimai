@@ -1,8 +1,12 @@
 # CUKIMAI
 
-**World Financial Galaxy** — a dashboard for keeping an eye on Forex, Crypto, and Gold in one place.
+**World Financial Galaxy**
 
-Built with Next.js 15, TypeScript, and a bit of Three.js for the 3D coin galaxy.
+A financial dashboard for monitoring Forex, Crypto, and Gold — all in one view.
+
+Built with Next.js 15, TypeScript, and Three.js.
+
+<br>
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=nextdotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -15,7 +19,7 @@ Built with Next.js 15, TypeScript, and a bit of Three.js for the 3D coin galaxy.
 
 ---
 
-## See It in Action
+## Demo
 
 <img src="docs/demo.gif" width="100%" alt="CUKIMAI demo"/>
 
@@ -25,54 +29,68 @@ Built with Next.js 15, TypeScript, and a bit of Three.js for the 3D coin galaxy.
 
 **Home**
 
-<img src="docs/home.png" width="100%" alt="Home page"/>
+<img src="docs/home.png" width="100%" alt="Home"/>
 
-**Forex** &nbsp;·&nbsp; **Crypto**
+**Forex**
 
-<img src="docs/forex.png" width="49%" alt="Forex page"/> <img src="docs/crypto.png" width="49%" alt="Crypto page"/>
+<img src="docs/forex.png" width="100%" alt="Forex"/>
+
+**Crypto**
+
+<img src="docs/crypto.png" width="100%" alt="Crypto"/>
 
 **Gold**
 
-<img src="docs/gold.png" width="100%" alt="Gold page"/>
+<img src="docs/gold.png" width="100%" alt="Gold"/>
 
 ---
 
-## What You Get
+## Features
 
-- Live Forex rates pulled from ExchangeRate API
-- Crypto prices from CoinGecko, updated in real-time
-- Gold price in XAU/USD via GoldAPI
-- A 3D coin galaxy you can spin around (Three.js + React Three Fiber)
+**Live market data**
+
+- Forex rates from ExchangeRate API
+- Cryptocurrency prices from CoinGecko
+- Gold price (XAU/USD) from GoldAPI
+
+**Interactive UI**
+
+- 3D coin galaxy rendered with Three.js and React Three Fiber
+- TradingView charts for each market
 - USD currency converter
-- TradingView charts embedded for each market
-- Layout that works from phone to ultrawide
-- Dark theme, because staring at charts all day shouldn't hurt
+
+**General**
+
+- Responsive layout, from mobile to wide desktop
+- Dark theme throughout
 
 ---
 
-## Stack
+## Tech Stack
 
-| Purpose | Tech |
-|---------|------|
+| Area | Tools |
+|------|-------|
 | Framework | Next.js 15 |
-| Language | TypeScript + JavaScript |
+| Language | TypeScript, JavaScript |
 | Styling | Tailwind CSS |
-| 3D scene | Three.js, React Three Fiber |
-| Motion | Framer Motion, GSAP |
+| 3D | Three.js, React Three Fiber |
+| Animation | Framer Motion, GSAP |
 
 ---
 
-## APIs Used
+## APIs
 
-| Market | Source | Notes |
-|--------|--------|-------|
-| Forex | [ExchangeRate API](https://exchangerate.host) | Free tier available |
-| Crypto | [CoinGecko](https://www.coingecko.com/en/api) | No key needed for basic endpoints |
-| Gold | [GoldAPI](https://www.goldapi.io) | Requires API key |
+| Market | Provider | Key Required |
+|--------|----------|--------------|
+| Forex | [ExchangeRate API](https://exchangerate.host) | No |
+| Crypto | [CoinGecko](https://www.coingecko.com/en/api) | No (free tier) |
+| Gold | [GoldAPI](https://www.goldapi.io) | Yes |
+
+The GoldAPI key can be added to a `.env` file. The other two work without one on their free tiers.
 
 ---
 
-## Running Locally
+## Getting Started
 
 ```bash
 git clone https://github.com/kamunanay/cukimai.git
@@ -81,31 +99,25 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-
-If you plan to use the gold price feature, drop your GoldAPI key into a `.env` file. The other two services work without a key on their free tiers.
+Then open [http://localhost:3000](http://localhost:3000).
 
 ---
 
-## Building for Production
+## Build
 
 ```bash
 npm run build
 npm start
 ```
 
-Tested on:
-
-- Vercel
-- Cloudflare Pages
-- Ubuntu / Debian VPS
+Verified to run on Vercel, Cloudflare Pages, and Ubuntu / Debian VPS.
 
 ---
 
 ## License
 
-[MIT](LICENSE) — use it, fork it, ship it.
+[MIT](LICENSE)
 
 ---
 
-<p align="center"><sub>Built by CUKIMAI</sub></p>
+<p align="center"><sub>CUKIMAI</sub></p>
