@@ -1,133 +1,111 @@
-
 # CUKIMAI
 
-### World Financial Galaxy
+**World Financial Galaxy** — a dashboard for keeping an eye on Forex, Crypto, and Gold in one place.
 
-Modern financial platform for **Forex**, **Crypto**, and **Gold**.
+Built with Next.js 15, TypeScript, and a bit of Three.js for the 3D coin galaxy.
 
-<p>
-<img src="https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=nextdotjs">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-<img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white">
-<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs">
-<img src="https://img.shields.io/github/license/kamunanay/cukimai?style=for-the-badge">
-</p>
+![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs)
+![License](https://img.shields.io/github/license/kamunanay/cukimai?style=for-the-badge)
 
-<img src="docs/banner.png" width="100%" alt="CUKIMAI Banner"/>
-
-</div>
+<img src="docs/banner.png" width="100%" alt="CUKIMAI banner"/>
 
 ---
 
-## Demo
+## See It in Action
 
-<p align="center">
-<img src="docs/demo.gif" width="100%" alt="Demo">
-</p>
+<img src="docs/demo.gif" width="100%" alt="CUKIMAI demo"/>
 
 ---
 
-## Preview
+## Screenshots
 
-| Home |
-|------|
-| <img src="docs/home.png"> |
+**Home**
 
-| Forex | Crypto |
-|-------|--------|
-| <img src="docs/forex.png"> | <img src="docs/crypto.png"> |
+<img src="docs/home.png" width="100%" alt="Home page"/>
 
-| Gold |
-|------|
-| <img src="docs/gold.png"> |
+**Forex** &nbsp;·&nbsp; **Crypto**
 
----
+<img src="docs/forex.png" width="49%" alt="Forex page"/> <img src="docs/crypto.png" width="49%" alt="Crypto page"/>
 
-## Features
+**Gold**
 
-- Real-time Forex
-- Real-time Cryptocurrency
-- Live Gold Price (XAU/USD)
-- Interactive 3D Coin Galaxy
-- USD Currency Converter
-- TradingView Charts
-- Responsive Design
-- Dark Premium UI
+<img src="docs/gold.png" width="100%" alt="Gold page"/>
 
 ---
 
-## Tech Stack
+## What You Get
 
-- Next.js 15
-- TypeScript
-- JavaScript
-- Tailwind CSS
-- Three.js
-- React Three Fiber
-- Framer Motion
-- GSAP
-
----
-
-## APIs
-
-| Service | API |
-|---------|-----|
-| Forex | ExchangeRate API |
-| Crypto | CoinGecko API |
-| Gold | GoldAPI |
+- Live Forex rates pulled from ExchangeRate API
+- Crypto prices from CoinGecko, updated in real-time
+- Gold price in XAU/USD via GoldAPI
+- A 3D coin galaxy you can spin around (Three.js + React Three Fiber)
+- USD currency converter
+- TradingView charts embedded for each market
+- Layout that works from phone to ultrawide
+- Dark theme, because staring at charts all day shouldn't hurt
 
 ---
 
-## Installation
+## Stack
+
+| Purpose | Tech |
+|---------|------|
+| Framework | Next.js 15 |
+| Language | TypeScript + JavaScript |
+| Styling | Tailwind CSS |
+| 3D scene | Three.js, React Three Fiber |
+| Motion | Framer Motion, GSAP |
+
+---
+
+## APIs Used
+
+| Market | Source | Notes |
+|--------|--------|-------|
+| Forex | [ExchangeRate API](https://exchangerate.host) | Free tier available |
+| Crypto | [CoinGecko](https://www.coingecko.com/en/api) | No key needed for basic endpoints |
+| Gold | [GoldAPI](https://www.goldapi.io) | Requires API key |
+
+---
+
+## Running Locally
 
 ```bash
 git clone https://github.com/kamunanay/cukimai.git
-
 cd cukimai
-
 npm install
-
 npm run dev
 ```
 
+Open [http://localhost:3000](http://localhost:3000).
+
+If you plan to use the gold price feature, drop your GoldAPI key into a `.env` file. The other two services work without a key on their free tiers.
+
 ---
 
-## Deploy
+## Building for Production
 
 ```bash
 npm run build
-
 npm start
 ```
 
-Compatible with:
+Tested on:
 
-- Cloudflare Pages
 - Vercel
-- Ubuntu VPS
-- Debian VPS
+- Cloudflare Pages
+- Ubuntu / Debian VPS
 
 ---
 
 ## License
 
-This project is licensed under the **MIT License**.
-
-[View License](LICENSE)
+[MIT](LICENSE) — use it, fork it, ship it.
 
 ---
 
-<div align="center">
-
-Made with ❤️ by **CUKIMAI**
-
-
----
-
----
-
-## License
-
-[MIT License](LICENSE)
+<p align="center"><sub>Built by CUKIMAI</sub></p>
